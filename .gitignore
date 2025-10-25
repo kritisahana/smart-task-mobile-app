@@ -1,0 +1,13 @@
+﻿node_modules/
+.expo/
+.expo-shared/
+dist/
+build/
+npm-debug.log*
+yarn-error.log*
+.env
+.env.*
+*.keystore
+*.p12
+*.jks
+*.mobileprovision
